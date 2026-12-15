@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>WalSavers Rewards Program</title>
   <meta name="description" content="Learn about eligibility requirements and steps for promotional gift card offers.">
-   <style>
+  <style>
     :root { --page-start:#f3f4f6; --page-end:#f3f4f6; --text:#1d2939; --muted:#64748b; --card:#fff; --red:#1764cf; --red-hover:#1558b8; --radius:16px; }
     * {box-sizing:border-box}
     html,body {margin:0;min-height:100%;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--text)}
@@ -22,13 +23,31 @@
     .steps li:first-child {margin-top:0}
     .step-number {flex:0 0 auto;color:var(--red);font-weight:700}
     .cta {display:flex;align-items:center;justify-content:center;width:100%;min-height:64px;margin:0 0 40px;padding:14px 24px;border:0;border-radius:var(--radius);background:var(--red);color:#fff;font:inherit;font-size:20px;font-weight:700;text-decoration:none;cursor:pointer;transition:background .15s ease,transform .15s ease}
-    .cta:hover {background:var(--red-hover)} .cta:active {transform:scale(.99)}
+    .cta:hover {background:var(--red-hover)}
+    .cta:active {transform:scale(.99)}
     .faq-title {margin:0 0 32px;text-align:center;font-size:20px;font-style:italic}
     .faq-item {margin-bottom:24px;text-align:center}
     .faq-item h3 {margin:0 0 8px;font-size:16px}
     .faq-item p {margin:0;color:var(--muted);line-height:1.6}
     footer {text-align:center;color:var(--muted);font-size:14px}
-    @media(min-width:768px) {.page{padding-top:48px}.logo{height:96px}h1{font-size:30px}.card{padding:32px}}
+
+    @media(max-width:767px) {
+      .page {padding:20px 16px}
+      .logo-wrap {margin-bottom:12px}
+      .logo {height:80px}
+      h1 {margin-bottom:16px}
+      .card {padding:20px;margin-bottom:16px}
+      .card h2 {margin-bottom:16px}
+      .steps li {margin-top:10px}
+      .cta {min-height:64px;margin-bottom:24px}
+    }
+
+    @media(min-width:768px) {
+      .page {padding-top:48px}
+      .logo {height:96px}
+      h1 {font-size:30px}
+      .card {padding:32px}
+    }
   </style>
 </head>
 <body>
